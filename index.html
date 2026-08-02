@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Look Professional. Stand Out.</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Dynamic Canvas Particle Background -->
+    <canvas id="bgCanvas"></canvas>
+
+    <!-- Header Section -->
+    <header class="main-header">
+        <h1 class="main-title">Look Professional.Stand out  <span class="gradient-text">Stand Out.</span></h1>
+        <p class="subtitle">Three exclusive designs crafted for digital excellence.</p>
+        <div class="badge-choose">✦ Choose your experience ✦</div>
+    </header>
+
+    <!-- Pricing / Cards Pricing Grid -->
+    <main class="cards-container">
+
+        <!-- Card 1: STARTER -->
+        <div class="pricing-card card-starter" data-tilt>
+            <div class="card-badge starter-badge">
+                <i class="fa-solid fa-shuffle"></i> STARTER
+            </div>
+            <h2 class="card-title">Essential</h2>
+            <p class="card-subtitle">Clean & Professional</p>
+
+            <ul class="features-list">
+                <li>
+                    <div class="icon-circle icon-green"><i class="fa-solid fa-circle-check"></i></div>
+                    <div>
+                        <strong>Modern Minimal Layout</strong>
+                        <span>Clean, distraction-free design</span>
+                    </div>
+                </li>
+                <li>
+                    <div class="icon-circle icon-green"><i class="fa-solid fa-user-tie"></i></div>
+                    <div>
+                        <strong>Logo, Name & Title</strong>
+                        <span>Professional identity display</span>
+                    </div>
+                </li>
+                <li>
+                    <div class="icon-circle icon-green"><i class="fa-solid fa-link"></i></div>
+                    <div>
+                        <strong>Essential Contact Buttons</strong>
+                        <span>All key connections</span>
+                    </div>
+                </li>
+                <li>
+                    <div class="icon-circle icon-green"><i class="fa-solid fa-vcard"></i></div>
+                    <div>
+                        <strong>vCard Download</strong>
+                        <span>One-click contact saving</span>
+                    </div>
+                </li>
+                <li>
+                    <div class="icon-circle icon-green"><i class="fa-solid fa-mobile-screen"></i></div>
+                    <div>
+                        <strong>Mobile Optimized</strong>
+                        <span>Perfect on all devices</span>
+                    </div>
+                </li>
+            </ul>
+
+            <!-- ✏️ حط رابط الكارت الأول هنا -->
+            <button class="btn-preview" onclick="openPreview('https://krymnhad163-pixel.github.io/starter/')">
+                Preview <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+
+        <!-- Card 2: BUSINESS -->
+        <div class="pricing-card card-business" data-tilt>
+            <div class="card-badge business-badge">
+                <i class="fa-solid fa-briefcase"></i> BUSINESS
+            </div>
+            <h2 class="card-title">Professional</h2>
+            <p class="card-subtitle">Enhanced Experience</p>
+
+            <ul class="features-list">
+                <li>
+                    <div class="icon-circle icon-purple"><i class="fa-solid fa-star"></i></div>
+                    <div>
+                        <strong>Premium Visual Layout</strong>
+                        <span>Sophisticated corporate design</span>
+                    </div>
+                </li>
+                <li>
+                    <div class="icon-circle icon-purple"><i class="fa-solid fa-gem"></i></div>
+                    <div>
+                        <strong>Smooth Animations</strong>
+                        <span>Elegant content reveal</span>
+                    </div>
+                </li>
+                <li>
+                    <div class="icon-circle icon-purple"><i class="fa-solid fa-pen-nib"></i></div>
+                    <div>
+                        <strong>Advanced Hover Effects</strong>
+                        <span>Interactive experience</span>
+                    </div>
+                </li>
+                <li>
+                    <div class="icon-circle icon-purple"><i class="fa-solid fa-palette"></i></div>
+                    <div>
+                        <strong>Brand Color Integration</strong>
+                        <span>Custom color schemes</span>
+                    </div>
+                </li>
+                <li>
+                    <div class="icon-circle icon-purple"><i class="fa-solid fa-id-card"></i></div>
+                    <div>
+                        <strong>Professional Contact System</strong>
+                        <span>Enhanced vCard with details</span>
+                    </div>
+                </li>
+            </ul>
+
+            <!-- ✏️ حط رابط الكارت الثاني هنا -->
+            <button class="btn-preview" onclick="openPreview('https://krymnhad163-pixel.github.io/busniess/')">
+                Preview <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+
+        <!-- Card 3: PREMIUM (Ultimate) -->
+        <div class="pricing-card card-premium" data-tilt>
+            <div class="card-badge premium-badge">
+                <i class="fa-solid fa-crown"></i> PREMIUM
+            </div>
+            <h2 class="card-title">Ultimate</h2>
+            <p class="card-subtitle">VIP Experience</p>
+
+            <ul class="features-list">
+                <li>
+                    <div class="icon-circle icon-gold"><i class="fa-solid fa-crown"></i></div>
+                    <div>
+                        <strong>High-end Custom UI</strong>
+                        <span>Luxury design with premium finish</span>
+                    </div>
+                </li>
+                <li>
+                    <div class="icon-circle icon-gold"><i class="fa-solid fa-film"></i></div>
+                    <div>
+                        <strong>Advanced Motion Effects</strong>
+                        <span>Cinematic animations & transitions</span>
+                    </div>
+                </li>
+                <li>
+                    <div class="icon-circle icon-gold"><i class="fa-solid fa-bolt"></i></div>
+                    <div>
+                        <strong>Interactive Click Effects</strong>
+                        <span>Ripple, particle & 3D effects</span>
+                    </div>
+                </li>
+                <li>
+                    <div class="icon-circle icon-gold"><i class="fa-solid fa-sliders"></i></div>
+                    <div>
+                        <strong>Dynamic Header Design</strong>
+                        <span>Living gradient with animated stars</span>
+                    </div>
+                </li>
+                <li>
+                    <div class="icon-circle icon-gold"><i class="fa-solid fa-bell"></i></div>
+                    <div>
+                        <strong>Elegant Notification System</strong>
+                        <span>Premium feedback with smooth alerts</span>
+                    </div>
+                </li>
+            </ul>
+
+            <!-- ✏️ حط رابط الكارت الذهبي اللي صممناه قبل كده هنا -->
+            <button class="btn-preview" onclick="openPreview('https://krymnhad163-pixel.github.io/premium/')">
+                Preview <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+
+    </main>
+
+    <!-- Footer Banner -->
+    <footer class="main-footer">
+        <div class="cta-pill">Ready when you are. Let's make it happen.</div>
+        <p class="copyright">&copy; 2026 Kareem Nehad - All Rights Reserved.</p>
+    </footer>
+
+    <!-- Interactive Live Preview Modal (iPhone Simulator) -->
+    <div id="previewModal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closePreview()"><i class="fa-solid fa-xmark"></i></button>
+            <div class="phone-frame">
+                <div class="phone-notch"></div>
+                <iframe id="previewIframe" src="" frameborder="0"></iframe>
+            </div>
+            <a id="externalLinkBtn" href="#" target="_blank" class="btn-open-external">
+                Open in Fullscreen <i class="fa-solid fa-up-right-from-square"></i>
+            </a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
